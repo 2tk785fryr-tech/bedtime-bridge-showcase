@@ -161,6 +161,9 @@ ul.ticks.minus li::before { content: "–"; color: var(--faint); }
   content: ""; position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
   width: 92px; height: 26px; border-radius: 20px; background: #000;
 }
+.phone .screen.shot { padding: 0; background: #0B1026; }
+.phone .screen.shot::before { display: none; }
+.phone .screen.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .phone.tilt-l { transform: rotate(-6deg) translateY(28px); }
 .phone.tilt-r { transform: rotate(5deg); }
 @media (max-width: 620px) { .phone { width: 210px; } .phone.tilt-l { display: none; } .phone.tilt-r { transform: none; } }
@@ -401,6 +404,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
 </div>
       <span class="eyebrow">For regular schedules, shifts and everything in between</span>
       <h1>Bedtime Bridge</h1>
+      <p class="lead" style="margin:-6px 0 10px"><b>Fits your routine, not the other way round.</b></p>
       <p class="lead" style="margin:-4px 0 14px">Alarms set for your <span class="rotate" data-words="Days,Swings,Nights,early flights,appointments,rotations">Days</span>.</p>
       <p class="lead"><span class="motto">Up on time, every time.</span> Bedtime Bridge reads your work schedule from your calendar, or from your week or rotation if you don't keep one. It sets your wake-up alarms every night, and makes sure you actually get up.</p>
       <div class="btns">
@@ -413,7 +417,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
         <div class="ui-label">Tonight</div>
         <div class="ui-card"><div class="ui-row"><span>Tomorrow</span><span class="ui-chip">Days</span></div>
           <div class="ui-big">Up 4:30</div><div class="muted small">Shift 6:30 · leave by 5:40</div></div>
-        <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#6D4AFF"></span>Alarms</span><b>4:30 · 4:35 · 4:40</b></div><div class="series"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#6D4AFF"></span>Alarm</span><b>4:30</b></div><div class="muted small">Backstops 4:50 · 5:05 · 5:20</div></div>
         <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#60A5FA"></span>Leave by</span><b>5:40</b></div><div class="muted small">38 min drive · <span style="color:#7DE3C8;font-weight:600">light traffic</span></div></div>
         <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#7DE3C8"></span>Sleep</span><b>7 h 10 min</b></div><div class="muted small">Wind-down at 20:20</div></div>
       </div></div>
@@ -434,6 +438,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
 
 <section class="tight">
   <div class="wrap center">
+    <p class="lead" style="max-width:720px;margin:0 auto 40px">Everyone's routine is different. Bedtime Bridge is built to fit yours: your schedule, kept in the app or in your calendar, how long you need to get ready, the drive, how many alarms you want, and when you go to bed. Set the parts that matter to you, and leave the rest.</p>
     <span class="eyebrow">Who it's for</span>
     <h2>You shouldn't have to remember to set an alarm.</h2>
     <p class="lead">Or work out what time it needs to be, or hope you heard it.</p>
@@ -456,13 +461,14 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
       <div>
         <div class="num">1</div>
         <h2>Your shifts</h2>
-        <span class="tag good">New in 0.6.0</span>
+        <span class="tag good">New in 0.6.1</span>
         <p>No work calendar needed. Tell the app when you work, whichever way suits you:</p>
         <ul class="ticks">
           <li><b>My week:</b> the same days and hours each week.</li>
           <li><b>A rotation:</b> a ready-made shift pattern or your own, with crew changes and a flex time per shift.</li>
-          <li><b>Your calendar:</b> the way you already do.</li>
+          <li><b>Your calendar:</b> the way you already do. Shifts not in it yet? Pick your days or rotation and the app adds them for the months ahead.</li>
           <li><b>An import:</b> your work's schedule from a file or a calendar link, kept in the app.</li>
+          <li><b>Move to the app:</b> already in your calendar? Bring your schedule, appointments, duty, or leave and days off into the app, one part at a time, and move back any time.</li>
         </ul>
         <p>Each shift type (Days, Swings, Nights) gets its own wake-up:</p>
         <ul class="ticks">
@@ -471,13 +477,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
           <li><b>Worked back from the drive:</b> get-ready time plus live traffic, so you leave on time.</li>
         </ul>
       </div>
-      <div class="phones"><div class="phone"><div class="screen">
-        <div class="ui-label">Your shifts</div>
-        <div class="ui-card"><div class="ui-row"><span class="ui-chip">Days</span><span class="muted small">6:30 – 15:00</span></div><div style="margin-top:6px">Up at <b>4:30</b>, every time</div></div>
-        <div class="ui-card"><div class="ui-row"><span class="ui-chip">Swings</span><span class="muted small">14:30 – 23:00</span></div><div style="margin-top:6px">Up at <b>8:00</b></div></div>
-        <div class="ui-card"><div class="ui-row"><span class="ui-chip blue">Appointment</span><span class="muted small">Dentist 9:15</span></div><div style="margin-top:6px">From the drive: up <b>7:20</b></div></div>
-        <div class="ui-card"><div class="ui-row"><span class="ui-chip blue">Flight</span><span class="muted small">DL 1234 9:15</span></div><div style="margin-top:6px">Airport by <b>7:45</b></div></div>
-      </div></div></div>
+      <div class="phones"><div class="phone"><div class="screen shot"><img src="images/schedule.png" alt="My schedule with a Days and Swings rotation" loading="lazy"></div></div></div>
     </div>
 
     <div class="split rev" style="margin-bottom:96px" id="home">
@@ -486,8 +486,8 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
         <h2>Your home</h2>
         <p>Pick how the app works with your house.</p>
         <div class="grid" style="display:grid;gap:12px">
-          <div class="card"><span class="tag">Home Assistant</span><p>The full setup. Your house sets the alarms at bedtime, runs your wake-up and bedtime routines, and steps in with lights and speakers if you're still in bed. Backstops work with My week and rotations too.</p></div>
-          <div class="card"><span class="tag">Apple Home</span><p>Your scenes run from the alarm buttons, a snooze fades the lights up, and backstops run on your home hub.</p></div>
+          <div class="card"><span class="tag">Home Assistant</span><p>The full setup. Your house sets the alarms at bedtime, runs your wake-up and bedtime routines, and steps in with lights and speakers if you're still in bed. Backstops work with My week and rotations, appointments get them too, and you set their times right in the app.</p></div>
+          <div class="card"><span class="tag">Apple Home</span><p>Your scenes run from the alarm buttons, a snooze fades the lights up, and backstops run on your home hub. Add, reset or delete each default scene from the app.</p></div>
           <div class="card"><span class="tag">None</span><p>Just the phone. Everything about alarms still works.</p></div>
         </div>
       </div>
@@ -512,15 +512,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
           <div class="card"><h3>Yourself</h3><p>One tap in the app. No setup at all.</p></div>
         </div>
       </div>
-      <div class="phones"><div class="phone"><div class="screen">
-        <div class="ui-label">How alarms get set</div>
-        <div class="ui-card" style="border-color:#6D4AFF"><div class="ui-row"><b>Sleep Focus</b><span class="pop" style="color:#7DE3C8">✓</span></div><div class="muted small">Ran at 22:41 last night</div></div>
-        <div class="ui-card"><div class="ui-row"><b>Shortcut at 22:00</b><span class="muted small">optional</span></div></div>
-        <div class="ui-card"><div class="ui-row"><span>Set ahead</span><b>2 mornings</b></div></div>
-        <div class="ui-label">Next</div>
-        <div class="ui-card"><div class="ui-row"><span>Fri</span><span class="ui-chip">Days</span><b>4:30</b></div></div>
-        <div class="ui-card"><div class="ui-row"><span>Sat</span><span class="ui-chip">Swings</span><b>8:00</b></div></div>
-      </div></div></div>
+      <div class="phones"><div class="phone"><div class="screen shot"><img src="images/how-alarms-set.png" alt="The How your alarms get set choice" loading="lazy"></div></div></div>
     </div>
   </div>
 </section>
@@ -536,12 +528,12 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
       <div class="card"><div class="ico">🔔</div><h3>Real alarms</h3><p>They ring through Silent mode and Focus, on the Lock Screen and in the Dynamic Island.</p></div>
       <div class="card"><div class="ico">☾</div><h3>Your next alarm is the snooze</h3><p>A live countdown on the Lock Screen. When your next alarm comes before the snooze would end, it is the snooze, so two alarms never ring together.</p></div>
       <div class="card"><div class="ico">↻</div><h3>Follow-up rings</h3><p>An alarm nobody answers rings again. Silence isn't taken as "I'm up".</p></div>
-      <div class="card"><div class="ico">›</div><h3>Stop on purpose</h3><p>A slide ends one alarm, never two. The last one takes slide and hold, so a half-asleep swipe just snoozes it.</p></div>
+      <div class="card"><div class="ico">›</div><h3>Stop on purpose</h3><p>A slide ends one alarm, never two. The last one takes slide and hold, so a half-asleep swipe just snoozes it. You choose how long the hold is.</p></div>
       <div class="card"><div class="ico">🛏</div><h3>"Am I up?"</h3><p>With a bed sensor it knows you stopped the alarm but stayed in bed, and keeps the later alarms.</p></div>
     </div>
     <div class="card hl" style="margin-top:20px">
       <div class="split" style="gap:28px">
-        <div><span class="tag amber">Home Assistant · Apple Home</span><h3>Backstops</h3><p>If you're still in bed as your deadline nears, the house gets louder step by step: a lamp, a push, then speakers and every light. Silent on every normal morning.</p></div>
+        <div><span class="tag amber">Home Assistant · Apple Home</span><h3>Backstops</h3><p>If you're still in bed as your deadline nears, the house gets louder step by step: a lamp, a push, then speakers and every light. Silent on every normal morning.</p><p>For work shifts and appointments, even one with no drive. Turn them on or off and set every time, in 5-minute steps, in Settings → Backstops.</p></div>
         <div class="backstop-steps" style="display:grid;gap:10px">
           <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#7DE3C8"></span>Early</span><span class="muted small">lamp on slowly</span></div></div>
           <div class="ui-card"><div class="ui-row"><span><span class="ui-dot" style="background:#FBBF24"></span>Deadline</span><span class="muted small">speakers, all lights</span></div></div>
@@ -555,15 +547,15 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
 <section class="alt" id="week">
   <div class="wrap">
     <div class="center" style="margin-bottom:48px">
-      <span class="eyebrow">New in 0.6.0</span>
+      <span class="eyebrow">Your week</span>
       <h2>Your week, your way.</h2>
       <p class="lead">Coming up is now your week. Change one day without touching the rest.</p>
     </div>
     <div class="grid3">
-      <div class="card"><div class="ico">📅</div><h3>Tap a day</h3><p>Change just that day: a day off, different hours, or working from home. + Leave, + Different hours and + Trip sit at the top; on a work trip, your first flight or meeting wakes you.</p></div>
+      <div class="card"><div class="ico">📅</div><h3>Tap a day</h3><p>Change just that day: a day off, different hours, working from home, or a duty day. + Leave, + Different hours and + Trip sit at the top; on a work trip, your first flight or meeting wakes you.</p></div>
       <div class="card"><div class="ico">⏸</div><h3>Skip until…</h3><p>No work alarms for a few days, like days off. Alarms you set yourself and wake-up events still ring. Undo it any time before then.</p></div>
       <div class="card"><div class="ico">✓</div><h3>Checked before bed</h3><p>Turned off a workday's alarm? A notification at 8 PM says why. Nothing set for the morning? At bedtime one asks: type a time right in it, or sleep in.</p></div>
-      <div class="card"><div class="ico">+</div><h3>Add to Apple Calendar</h3><p>With your schedule kept in the app, your workdays go into a Work calendar. Move or delete a shift there and the app follows, with Put it back if you change your mind.</p></div>
+      <div class="card"><div class="ico">+</div><h3>Keep a copy in Calendar</h3><p>With your schedule kept in the app, your workdays go into a calendar, and so do the appointments, duty and leave you've moved to the app. Move or delete a shift there and the app follows, with Put it back if you change your mind.</p></div>
       <div class="card"><div class="ico">⟳</div><h3>Share your rotation</h3><p>Send it to a coworker by link or QR code.</p></div>
       <div class="card"><div class="ico">⇣</div><h3>Import your schedule</h3><p>Bring in your work's schedule from a file or a calendar link.</p></div>
     </div>
@@ -589,6 +581,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
           <li><b>Leave-by reminders</b> from live traffic (Apple Maps, Google or TomTom), checked again in the morning.</li>
           <li><b>How's the traffic?</b> Light, moderate or heavy, in colour, and how it compares with your usual drive.</li>
           <li><b>Bad-weather extra time:</b> snow or ice moves your alarms earlier.</li>
+          <li><b>Where the drive starts:</b> from home, or from where you're staying when away.</li>
           <li><b>Sleeping-in mornings:</b> nothing on, no alarm.</li>
         </ul>
       </div>
@@ -596,16 +589,20 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
     <div class="grid4" style="margin-top:20px">
       <div class="card"><h3>Naps</h3><p class="small">Their own short alarm series.</p></div>
       <div class="card"><h3>Temporary alarms</h3><p class="small">A one-off early start, plan untouched.</p></div>
-      <div class="card"><h3>Duty days</h3><p class="small">Military rotations with muster times.</p></div>
+      <div class="card"><h3>Duty days</h3><p class="small">Military rotations with muster times, kept in the app or in a calendar.</p></div>
       <div class="card"><h3>Widgets &amp; Siri</h3><p class="small">Live Activities, controls, the Action button, and Skip tomorrow on the Home Screen.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>Trips</h3><p class="small">Flights wake you for the airport and show once. Times are in the time zone where they happen, and the weather follows you.</p></div>
+      <div class="card"><h3>Trips</h3><p class="small">Flights wake you for the airport and show once, with the drive to your terminal. Your work week stays on home time, and the weather follows you.</p></div>
       <div class="card"><h3>Holidays</h3><p class="small">Shown on your week. My week takes federal holidays off; tap Take it off on others.</p></div>
       <div class="card"><h3>Weekly summary</h3><p class="small">The week ahead at a glance.</p></div>
-      <div class="card"><h3>Private</h3><p class="small">No account, no tracking. Your schedule stays on your phone; Settings › Privacy says what goes where.</p></div>
+      <div class="card"><h3>Private</h3><p class="small">No account, no tracking. Your schedule stays on your phone; Settings → Privacy says what goes where.</p></div>
       <div class="card"><h3>History</h3><p class="small">A week of days: bed time, hours slept, alarms, snoozes, colour-coded.</p></div>
       <div class="card"><h3>Briefings</h3><p class="small">A short spoken morning and bedtime rundown: your day, leave by, the weather, the sleep you'll get.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>Settings, grouped</h3><p class="small">By what they're for: waking up, your schedule, getting to work, going to bed, your smart home.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>See how it works</h3><p class="small">A short walkthrough of a night and a morning, and a Quick tour of the main screens.</p></div>
+      <div class="card"><h3>Settings, grouped</h3><p class="small">By what they're for: waking up, your schedule, getting to work, going to bed, your smart home.</p></div>
+      <div class="card"><h3>See how it works</h3><p class="small">A short walkthrough of a night and a morning, and a Quick tour of the main screens.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>Your routine</h3><p class="small">Your way to work in legs (drive, train, walk, bike), stops like coffee or the gym, and get ready for each kind of morning.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>Appointments</h3><p class="small">Pick the place by name, arrive early for just that one, and give it backstops, even with no drive.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>Change alarms</h3><p class="small">One screen: pick why, then how much later. Anything that could let you sleep through asks for a hold and Face ID.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>A tutorial that fits you</h3><p class="small">It starts with where your schedule is and sets the app up to match your routine.</p></div>
     </div>
   </div>
 </section>
