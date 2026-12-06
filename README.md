@@ -1,13 +1,12 @@
-<!-- DRAFT for review (v0.5.4 item 36). Goes to bedtime-bridge-showcase as README.md once the owner OKs it.
-     📷 marks a screenshot (dark mode, nothing personal showing); images go in images/ in that repo. -->
-
 <p align="center">
-  📷 <i>App icon</i>
+  <img src="images/icon.png" width="128" alt="Bedtime Bridge app icon">
 </p>
 
 <h1 align="center">Bedtime Bridge</h1>
 
 <p align="center"><b>Up on time, every time.</b></p>
+
+<p align="center"><b>Fits your routine, not the other way round.</b></p>
 
 <p align="center">
 For regular schedules, shifts and everything in between. Bedtime Bridge reads your work schedule
@@ -16,12 +15,12 @@ alarms every night, then makes sure you actually get up.
 </p>
 
 <p align="center">
-  <a href="#">Join the TestFlight beta</a> ·
+  <a href="https://2tk785fryr-tech.github.io/bedtime-bridge-showcase/survey.html">Ask to join the beta</a> ·
   <a href="https://github.com/2tk785fryr-tech/bedtime-bridge-shortcuts">Shortcuts</a> ·
   <a href="https://github.com/2tk785fryr-tech/bedtime-bridge-homeassistant">Home Assistant</a>
 </p>
 
-📷 *Hero: three phone screens side by side (Tonight, an alarm ringing, the Lock Screen countdown)*
+<p align="center"><img src="images/hero.png" alt="Tonight, an alarm ringing, and the snooze countdown on the Lock Screen"></p>
 
 ---
 
@@ -35,6 +34,11 @@ alarms every night, then makes sure you actually get up.
 You shouldn't have to remember to set an alarm, work out what time it needs to be, or hope you
 heard it.
 
+Everyone's routine is different. Bedtime Bridge is built to fit yours: your schedule, kept in the
+app or in your calendar, how long you need to get ready, the way you get to work, how many alarms
+you want, and when you go to bed. Set the parts that matter to you, and leave the rest. The
+tutorial starts with where your schedule is and sets the app up to match.
+
 ---
 
 ## The three parts that matter
@@ -46,12 +50,16 @@ Tell the app when you work, whichever way suits you. No work calendar needed:
 - **My week:** the same days and hours each week.
 - **A rotation:** pick a ready-made shift pattern or build your own. Change crews from a date,
   give a shift a flex time, and share your rotation with a coworker by link or QR code.
-- **Your calendar:** put your shifts in Apple Calendar the way you already do.
+- **Your calendar:** put your shifts in Apple Calendar the way you already do. Not there yet? Pick
+  your days or your rotation and the app adds the shifts for the months ahead.
 - **An import:** your work's schedule from a file or a calendar link, kept in the app.
+- **Move to the app:** already in your calendar? Bring your work schedule, appointments, duty, or
+  leave and days off into the app, one part at a time, and move back any time. Nothing is deleted
+  from your calendar.
 
-Schedule kept in the app and want it on your calendar too? **Add to Apple Calendar** copies your workdays into a Work
-calendar. Move or delete a shift there and the app follows, with **Put it back** if you change your
-mind.
+Kept in the app and want it on your calendar too? **Keep a copy in Calendar** puts your workdays,
+and the appointments, duty and leave you've moved, into a calendar. Move or delete a shift there and
+the app follows, with **Put it back** if you change your mind.
 
 Bedtime Bridge knows each shift type ("Days", "Swings", "Nights") and gives each its own wake-up:
 
@@ -60,10 +68,11 @@ Bedtime Bridge knows each shift type ("Days", "Swings", "Nights") and gives each
 - **worked back from the drive:** your get-ready time plus the drive, so you leave on time.
 
 Appointments, flights, remote days, vacations and holidays are handled too, each the way you'd
-expect: a flight wakes you for the airport, a remote day skips the drive, a vacation day lets you
-sleep.
+expect: a flight wakes you for the airport (and the right terminal), a remote day skips the drive,
+a vacation day lets you sleep. Type an appointment's place by name and pick it from the
+suggestions, and set how early you want to be there for just that one.
 
-📷 *Screenshot: Settings → Your schedule with Days and Swings*
+<img src="images/schedule.png" width="300" alt="My schedule with a Days and Swings rotation">
 
 ### 2. Your home
 
@@ -71,11 +80,11 @@ Pick how the app works with your house:
 
 | | |
 |---|---|
-| **Home Assistant** | The full setup. Home Assistant sets the alarms at bedtime, runs your wake-up and bedtime routines, and steps in with lights and speakers if you're still in bed when you should be up. The backstops work with My week and rotations too. |
-| **Apple Home** | Your Home scenes run from the alarm buttons, and a snooze can fade the lights up. Backstops are written as Home automations on your home hub. |
+| **Home Assistant** | The full setup. Home Assistant sets the alarms at bedtime, runs your wake-up and bedtime routines, and steps in with lights and speakers if you're still in bed when you should be up. The backstops work with My week and rotations, appointments get them too, and you set their times in the app. |
+| **Apple Home** | Your Home scenes run from the alarm buttons, and a snooze can fade the lights up. Backstops are written as Home automations on your home hub. Add, reset or delete each default scene from the app. |
 | **None** | Just the phone. Everything about alarms still works. |
 
-📷 *Screenshot: Settings → Home system*
+<img src="images/home-system.png" width="300" alt="Settings → Home system">
 
 ### 3. How your alarms get set
 
@@ -84,24 +93,25 @@ Set it up once and forget it:
 - **A Focus filter (recommended):** when Sleep Focus turns on at bedtime, the app plans tomorrow
   and sets your alarms. Nothing to remember, and it works even if you swiped the app away.
 - **A shortcut:** at a time you choose, and it can dim the lights or play music at the same
-  time.
+  time. Or have the automation run the app's own Set Tomorrow's Alarms action, with nothing to
+  download.
 - **Yourself, from the app:** one tap.
 
 Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 
-📷 *Screenshot: the "How your alarms get set" choice*
+<img src="images/how-alarms-set.png" width="300" alt="The How your alarms get set choice">
 
 ---
 
 ## Your week, your way
 
-- **Coming up is your week.** Tap a day to change just that day: a day off, different hours, or
-  working from home.
+- **Coming up is your week.** Tap a day to change just that day: a day off, different hours,
+  working from home, or a duty day. Tap an appointment kept in the app to change it.
 - **+ Leave and + Different hours** sit at the top, for a quick change.
 - **Skip until…** takes the alarms off for a few days, and you can undo it any time before then.
 - **An evening check:** if you turned off tomorrow's alarm and it's a workday, a notification at 8 PM reminds you.
 
-📷 *Screenshot: Coming up with the week*
+<img src="images/coming-up.png" width="300" alt="Coming up with the week">
 
 ---
 
@@ -115,13 +125,17 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 - **Snooze with a countdown** you can see on the Lock Screen.
 - **Follow-up rings.** If an alarm goes unanswered, it rings again.
 - **Stop means stop, on purpose.** A slide to stop one alarm, a hold to end them all, so a
-  half-asleep tap doesn't end your morning.
+  half-asleep tap doesn't end your morning. You choose how long the hold is.
+- **Change alarms:** one screen for sleeping longer or a changed start. Pick why, then how much
+  later; anything that could let you sleep through asks for a hold and Face ID.
 - **"Am I up?"** With a bed sensor, the app knows if you stopped the alarm but stayed in bed, and
   keeps the later alarms.
 - **Backstops** (Home Assistant or Apple Home): if you're still in bed as your deadline nears,
-  the house gets louder, step by step: a lamp, then speakers and every light.
+  the house gets louder, step by step: a lamp, then speakers and every light. For work shifts and
+  appointments, even one with no drive. Turn them on or off and set every time in Settings →
+  Backstops; with Home Assistant, the times are saved there too, so both always match.
 
-📷 *Screenshot: an alarm ringing* · 📷 *Screenshot: the snooze countdown on the Lock Screen*
+<img src="images/alarm-ringing.png" width="300" alt="An alarm ringing on the Lock Screen"> <img src="images/lock-screen-countdown.png" width="300" alt="The snooze countdown on the Lock Screen">
 
 ---
 
@@ -132,17 +146,35 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 - **Go-to-bed reminders** that get firmer if you're still up.
 - **Tomorrow's plan in the evening:** when you're up, when to leave, and why.
 
-📷 *Screenshot: Tonight with tomorrow's plan*
+<img src="images/tonight.png" width="300" alt="Tonight with tomorrow's plan">
 
 ## Your morning
 
 - **Leave-by reminders** from live traffic (Apple Maps, Google or TomTom), checked again in the
   morning.
 - **Bad-weather extra time:** snow or ice moves your alarms earlier.
+- **Where the drive starts:** from home, or from where you're staying when away. Your morning
+  shows it, with Change.
 - **Good Morning** turns off Sleep Focus and starts your morning routine.
 - **Sleeping-in mornings:** on a day with nothing on, no alarm, and an easy way to say you're up.
 
-📷 *Screenshot: Your morning with the leave-by time*
+<img src="images/morning.png" width="300" alt="Your morning with the leave-by time">
+
+## Your routine
+
+Settings → Your routine holds the things that make your mornings yours, each one optional:
+
+- **Your way to work, in legs:** drive, train, walk or bike, each with its own extra minutes, and
+  another way for one morning (or Just drive).
+- **Stops:** a quick one on the way (coffee), a place before work (the gym, daycare), or a workout
+  at home. On chosen days, or added or skipped for one morning. A stop that moves your alarm moves
+  go to bed the night before too.
+- **Get ready and sleep goal for each kind of morning:** work, appointments and days off.
+- **A sound for each kind of alarm**, so you know what the morning is.
+- **Up by on days off:** one gentle alarm to keep your body clock steady.
+- **Never before and Never after:** a guard for when a calendar event has the wrong time.
+
+<img src="images/routine.png" width="300" alt="Settings → Your routine">
 
 ---
 
@@ -150,10 +182,10 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 
 - **Naps** with their own short alarm series.
 - **Temporary alarms** for a one-off early start, without touching your plan.
-- **Military duty days** on a rotation, with muster times.
+- **Military duty days** on a rotation, with muster times, kept in the app or in a calendar.
 - **Widgets, Live Activities, Control Center controls and Siri.**
-- **Trips:** times show in the time zone where they happen, the morning weather follows you, and a flight
-  shows once.
+- **Trips:** times show in the time zone where they happen, your work week stays on home time, the
+  morning weather follows you, and a flight shows once.
 - **Weekly summary** of the week ahead.
 - **History:** what happened each day: bed time, hours slept, alarms and snoozes.
 - **Briefings:** a short spoken morning and bedtime rundown.
@@ -161,7 +193,7 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
   bed and your smart home. New setups start grouped; **Show all options** brings back the full list.
 - **Your clock, your icon:** 12- or 24-hour, and a choice of app icons.
 
-📷 *Screenshot: widgets on the Home Screen*
+<img src="images/widgets.png" width="300" alt="Widgets on the Home Screen">
 
 ---
 
@@ -171,7 +203,7 @@ A short setup walks you through your work schedule, your home and how your alarm
 the app asks for a permission only when a feature needs it. **See how it works** (a short
 walkthrough of a night and a morning) and a **Quick tour** of the main screens are in Settings.
 
-📷 *Screenshot: the first How to use page*
+<img src="images/tutorial.png" width="300" alt="The first How to use page">
 
 ---
 
