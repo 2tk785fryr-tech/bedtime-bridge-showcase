@@ -54,11 +54,11 @@ Tell the app when you work, whichever way suits you. No work calendar needed:
   your days or your rotation and the app adds the shifts for the months ahead.
 - **An import:** your work's schedule from a file or a calendar link, kept in the app.
 - **Move to the app:** already in your calendar? Bring your work schedule, appointments, duty, or
-  leave and days off into the app, one part at a time, and move back any time. Nothing is deleted
+  vacations and days off into the app, one part at a time, and move back any time. Nothing is deleted
   from your calendar.
 
 Kept in the app and want it on your calendar too? **Keep a copy in Calendar** puts your workdays,
-and the appointments, duty and leave you've moved, into a calendar. Move or delete a shift there and
+and the appointments, duty and vacations you've moved, into a calendar. Move or delete a shift there and
 the app follows, with **Put it back** if you change your mind.
 
 Bedtime Bridge knows each shift type ("Days", "Swings", "Nights") and gives each its own wake-up:
@@ -107,7 +107,7 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 
 - **Coming up is your week.** Tap a day to change just that day: a day off, different hours,
   working from home, or a duty day. Tap an appointment kept in the app to change it.
-- **+ Leave and + Different hours** sit at the top, for a quick change.
+- **+ Vacation and + Different hours** sit at the top, for a quick change.
 - **Skip until…** takes the alarms off for a few days, and you can undo it any time before then.
 - **An evening check:** if you turned off tomorrow's alarm and it's a workday, a notification at 8 PM reminds you.
 
