@@ -445,7 +445,6 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
       <div>
         <div class="num">1</div>
         <h2>Your shifts</h2>
-        <span class="tag good">New in 0.6.1</span>
         <p>No work calendar needed. Tell the app when you work, whichever way suits you:</p>
         <ul class="ticks">
           <li><b>My week:</b> the same days and hours each week.</li>
@@ -518,6 +517,7 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
         </div>
       </div>
     </div>
+    <div class="card hl" style="margin-top:20px"><span class="tag good">New</span> <span class="tag amber">Home Assistant · Apple Home</span><h3>Home overview</h3><p>Before bed, one picture of your house and bedroom: the alarm system, doors, garage, lights, fan, curtains and bed. Tap to lock up, close the garage or turn off a light. Unlocking or disarming asks for Face ID, and the garage can only be closed.</p></div>
   </div>
 </section>
 
@@ -529,12 +529,19 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
       <p class="lead">Coming up is now your week. Change one day without touching the rest.</p>
     </div>
     <div class="grid3">
-      <div class="card"><div class="ico">📅</div><h3>Tap a day</h3><p>Change just that day: a day off, different hours, working from home, or a duty day. + Vacation, + Different hours and + Trip sit at the top; on a work trip, your first flight or meeting wakes you.</p></div>
+      <div class="card"><div class="ico">📅</div><h3>Tap a day</h3><p>Change just that day: a day off, different hours, working from home, or a duty day. + Vacation, + Different hours and + Work trip sit at the top; on a work trip, your first flight or meeting wakes you.</p></div>
       <div class="card"><div class="ico">⏸</div><h3>Skip until…</h3><p>No work alarms for a few days, like days off. Alarms you set yourself and wake-up events still ring. Undo it any time before then.</p></div>
       <div class="card"><div class="ico">✓</div><h3>Checked before bed</h3><p>Turned off a workday's alarm? A notification at 8 PM says why. Nothing set for the morning? At bedtime one asks: type a time right in it, or sleep in.</p></div>
       <div class="card"><div class="ico">+</div><h3>Keep a copy in Calendar</h3><p>With your schedule kept in the app, your workdays go into a calendar, and so do the appointments, duty and vacations you've moved to the app. Move or delete a shift there and the app follows, with Put it back if you change your mind.</p></div>
       <div class="card"><div class="ico">⟳</div><h3>Share your rotation</h3><p>Send it to a coworker by link or QR code.</p></div>
       <div class="card"><div class="ico">⇣</div><h3>Import your schedule</h3><p>Bring in your work's schedule from a file or a calendar link.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>The week and the month</h3><p>Your next seven days on Tonight, and a month on Coming up. A red outline means an early wake-up, a blue dot a flight or a wake-up event. Edit several days at once.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>This Week and Tomorrow widgets</h3><p>See your week on the Home Screen, and tap a day to switch it to work, home or off.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>Tomorrow is covered</h3><p>Turn it on, and Tonight says each evening that tomorrow is covered, or what's missing. Run when I get home checks the plan as you arrive.</p></div>
+    </div>
+    <div class="phones" style="margin-top:48px;flex-wrap:wrap">
+      <div class="phone"><div class="screen shot"><img src="images/week.png" alt="Tonight with your next seven days" loading="lazy"></div></div>
+      <div class="phone"><div class="screen shot"><img src="images/coming-up.png" alt="Coming up as a month" loading="lazy"></div></div>
     </div>
   </div>
 </section>
@@ -557,18 +564,19 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
         <ul class="ticks">
           <li><b>Leave-by reminders</b> from live traffic (Apple Maps, Google or TomTom), checked again in the morning.</li>
           <li><b>How's the traffic?</b> Light, moderate or heavy, in colour, and how it compares with your usual drive.</li>
-          <li><b>Bad-weather extra time:</b> snow or ice moves your alarms earlier.</li>
+          <li><b>Bad-weather extra time:</b> bad weather from wake-up to arrival moves your alarms earlier, with time to clear snow off the car or drive slower on wet or icy roads. You set how much.</li>
+          <li><b>Get ready, then leave:</b> the Lock Screen countdown can show when to get ready first, then when to leave.</li>
           <li><b>Where the drive starts:</b> from home, or from where you're staying when away.</li>
           <li><b>Sleeping-in mornings:</b> nothing on, no alarm.</li>
         </ul>
       </div>
     </div>
     <div class="grid4" style="margin-top:20px">
-      <div class="card"><h3>Naps</h3><p class="small">Their own short alarm series.</p></div>
+      <div class="card"><h3>Naps</h3><p class="small">One alarm by default. Pick the event you need to be up for, and the nap ends in time.</p></div>
       <div class="card"><h3>Temporary alarms</h3><p class="small">A one-off early start, plan untouched.</p></div>
-      <div class="card"><h3>Duty days</h3><p class="small">Military rotations with muster times, kept in the app or in a calendar.</p></div>
-      <div class="card"><h3>Widgets &amp; Siri</h3><p class="small">Live Activities, controls, the Action button, and Skip tomorrow on the Home Screen.</p></div>
-      <div class="card"><h3>Trips</h3><p class="small">Flights wake you for the airport and show once, with the drive to your terminal. Your work week stays on home time, and the weather follows you.</p></div>
+      <div class="card"><h3>Duty days</h3><p class="small">Military rotations with muster times, kept in the app or in a calendar. Duty moved, swapped, or going underway? Fix it in a few taps, with Undo.</p></div>
+      <div class="card"><h3>Widgets &amp; Siri</h3><p class="small">Live Activities, controls, the Action button, and Skip tomorrow on the Home Screen. In Sleep Focus the Lock Screen may say No Alarm; add the Bedtime Bridge widget under the time to see your next alarm there.</p></div>
+      <div class="card"><h3>Trips</h3><p class="small">Flights wake you for the airport and show once, with the drive to your terminal. Time off with flights counts as away by itself, and a trip can have several places to stay. Your work week stays on home time, and the weather follows you.</p></div>
       <div class="card"><h3>Holidays</h3><p class="small">Shown on your week. My week takes federal holidays off; tap Take it off on others.</p></div>
       <div class="card"><h3>Weekly summary</h3><p class="small">The week ahead at a glance.</p></div>
       <div class="card"><h3>Private</h3><p class="small">No account, no tracking. Your schedule stays on your phone; Settings → Privacy says what goes where.</p></div>
@@ -576,10 +584,10 @@ nav.top.scrolled { background: rgba(11,16,38,.92); box-shadow: 0 8px 30px rgba(0
       <div class="card"><h3>Briefings</h3><p class="small">A short spoken morning and bedtime rundown: your day, leave by, the weather, the sleep you'll get.</p></div>
       <div class="card"><h3>Settings, grouped</h3><p class="small">By what they're for: waking up, your schedule, getting to work, going to bed, your smart home.</p></div>
       <div class="card"><h3>See how it works</h3><p class="small">A short walkthrough of a night and a morning, and a Quick tour of the main screens.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>Your routine</h3><p class="small">Your way to work in legs (drive, train, walk, bike), stops like coffee or the gym, and get ready for each kind of morning.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>Appointments</h3><p class="small">Pick the place by name, arrive early for just that one, and give it backstops, even with no drive.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>Change alarms</h3><p class="small">One screen: pick why, then how much later. Anything that could let you sleep through asks for a hold and Face ID.</p></div>
-      <div class="card"><span class="tag good">New</span><h3>A tutorial that fits you</h3><p class="small">It starts with where your schedule is and sets the app up to match your routine.</p></div>
+      <div class="card"><h3>Your routine</h3><p class="small">Your way to work in legs (drive, train, walk, bike), stops like coffee or the gym, and get ready for each kind of morning.</p></div>
+      <div class="card"><h3>Appointments</h3><p class="small">Pick the place by name, arrive early for just that one, and give it backstops, even with no drive.</p></div>
+      <div class="card"><span class="tag good">New</span><h3>Change alarms</h3><p class="small">One screen: tap why, then a time bubble. The new time and backstops stay at the bottom with the slider. No alarms is red and takes a hold. Anything that could let you sleep through asks for Face ID.</p></div>
+      <div class="card"><h3>A tutorial that fits you</h3><p class="small">It starts with where your schedule is and sets the app up to match your routine.</p></div>
     </div>
   </div>
 </section>

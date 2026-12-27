@@ -107,11 +107,16 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 
 - **Coming up is your week.** Tap a day to change just that day: a day off, different hours,
   working from home, or a duty day. Tap an appointment kept in the app to change it.
-- **+ Vacation and + Different hours** sit at the top, for a quick change.
+- **+ Vacation, + Different hours and + Work trip** sit at the top, for a quick change.
+- **The next seven days on Tonight, and a month on Coming up.** A red outline means an early wake-up,
+  a blue dot a flight or a wake-up event. Edit days changes several at once.
+- **This Week and Tomorrow widgets:** see your week on the Home Screen, and tap a day to switch it.
 - **Skip until…** takes the alarms off for a few days, and you can undo it any time before then.
 - **An evening check:** if you turned off tomorrow's alarm and it's a workday, a notification at 8 PM reminds you.
+- **Tomorrow is covered** (off until you turn it on): each evening Tonight says tomorrow is covered,
+  or what's missing. **Run when I get home** checks the plan as you arrive.
 
-<img src="images/coming-up.png" width="300" alt="Coming up with the week">
+<img src="images/week.png" width="300" alt="Tonight with your next seven days"> <img src="images/coming-up.png" width="300" alt="Coming up as a month">
 
 ---
 
@@ -126,8 +131,9 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 - **Follow-up rings.** If an alarm goes unanswered, it rings again.
 - **Stop means stop, on purpose.** A slide to stop one alarm, a hold to end them all, so a
   half-asleep tap doesn't end your morning. You choose how long the hold is.
-- **Change alarms:** one screen for sleeping longer or a changed start. Pick why, then how much
-  later; anything that could let you sleep through asks for a hold and Face ID.
+- **Change alarms:** one screen for sleeping longer or a changed start. Tap why, then a time
+  bubble; the new time and backstops stay at the bottom with the slider. No alarms is red and
+  takes a hold; anything that could let you sleep through asks for Face ID.
 - **"Am I up?"** With a bed sensor, the app knows if you stopped the alarm but stayed in bed, and
   keeps the later alarms.
 - **Backstops** (Home Assistant or Apple Home): if you're still in bed as your deadline nears,
@@ -145,6 +151,9 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
   you get the sleep you meant to.
 - **Go-to-bed reminders** that get firmer if you're still up.
 - **Tomorrow's plan in the evening:** when you're up, when to leave, and why.
+- **Home overview** (Home Assistant or Apple Home): one picture of your house and bedroom, with the
+  alarm system, doors, garage, lights, fan, curtains and bed. Unlocking or disarming asks for Face
+  ID, and the garage can only be closed.
 
 <img src="images/tonight.png" width="300" alt="Tonight with tomorrow's plan">
 
@@ -152,9 +161,11 @@ Whichever you choose, the next 2 mornings are always set ahead as a safety net.
 
 - **Leave-by reminders** from live traffic (Apple Maps, Google or TomTom), checked again in the
   morning.
-- **Bad-weather extra time:** snow or ice moves your alarms earlier.
+- **Bad-weather extra time:** bad weather from wake-up to arrival moves your alarms earlier, with time to clear snow off the car or drive slower on wet or icy roads. You set how much.
 - **Where the drive starts:** from home, or from where you're staying when away. Your morning
   shows it, with Change.
+- **Get ready, then leave:** the Lock Screen countdown can show when to get ready first, then when to
+  leave.
 - **Good Morning** turns off Sleep Focus and starts your morning routine.
 - **Sleeping-in mornings:** on a day with nothing on, no alarm, and an easy way to say you're up.
 
@@ -180,12 +191,14 @@ Settings → Your routine holds the things that make your mornings yours, each o
 
 ## And more
 
-- **Naps** with their own short alarm series.
+- **Naps** with one alarm by default. Pick the event you need to be up for, and the nap ends in time.
 - **Temporary alarms** for a one-off early start, without touching your plan.
-- **Military duty days** on a rotation, with muster times, kept in the app or in a calendar.
+- **Military duty days** on a rotation, with muster times, kept in the app or in a calendar. Duty
+  moved, swapped, or going underway? Fix it in a few taps, with Undo.
 - **Widgets, Live Activities, Control Center controls and Siri.**
 - **Trips:** times show in the time zone where they happen, your work week stays on home time, the
-  morning weather follows you, and a flight shows once.
+  morning weather follows you, and a flight shows once. Time off with flights counts as away by
+  itself, and a trip can have several places to stay.
 - **Weekly summary** of the week ahead.
 - **History:** what happened each day: bed time, hours slept, alarms and snoozes.
 - **Briefings:** a short spoken morning and bedtime rundown.
